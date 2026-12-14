@@ -44,14 +44,25 @@ class Probe(pl.Callback):
         self.compute = 0.0
         self.lr = []
         self.batch_times = []
+        self.loader_times = []
         self.fits = 0
         self._start = None
+        self._loader_start = None
+        self._awaiting_first_batch = False
 
     def on_train_start(self, trainer, pl_module):
         self.fits += 1
 
+    def on_train_epoch_start(self, trainer, pl_module):
+        self._loader_start = time.monotonic()
+        self._awaiting_first_batch = True
+
     def on_train_batch_start(self, trainer, pl_module, batch, batch_idx):
-        self._start = time.monotonic()
+        now = time.monotonic()
+        if self._awaiting_first_batch and self._loader_start is not None:
+            self.loader_times.append(now - self._loader_start)
+            self._awaiting_first_batch = False
+        self._start = now
 
     def on_train_batch_end(self, trainer, pl_module, outputs, batch, batch_idx):
         if GPU:
@@ -71,7 +82,7 @@ def dump():
             "fits": probe.fits, "wall_s": time.monotonic() - probe.t0, "compute_s": probe.compute,
             "unique_samples": len(model.seen), "site_samples": args.samples,
             "classes_seen": sorted({int(dm.labels[i]) for i in model.seen}),
-            "lr": probe.lr, "batch_times": probe.batch_times,
+            "lr": probe.lr, "batch_times": probe.batch_times, "loader_times": probe.loader_times,
             "max_rss_mb": resource.getrusage(resource.RUSAGE_SELF).ru_maxrss / 1024,
             "gpu_max_alloc_mb": torch.cuda.max_memory_allocated() / 2**20 if GPU else 0.0,
         },
