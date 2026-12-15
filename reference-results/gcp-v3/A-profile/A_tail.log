@@ -1,0 +1,80 @@
+2026-12-15 18:36:35,930 - INFO - /opt/of3-venv/lib/python3.12/site-packages/pytorch_lightning/core/module.py:522: You called `self.log('train/lddt_inter_dna_dna_15', ..., logger=True)` but have no logger configured. You can enable one by doing `Trainer(logger=ALogger(...))`
+2026-12-15 18:36:35,932 - INFO - /opt/of3-venv/lib/python3.12/site-packages/pytorch_lightning/core/module.py:522: You called `self.log('train/lddt_inter_ligand_ligand', ..., logger=True)` but have no logger configured. You can enable one by doing `Trainer(logger=ALogger(...))`
+2026-12-15 18:36:35,933 - INFO - /opt/of3-venv/lib/python3.12/site-packages/pytorch_lightning/core/module.py:522: You called `self.log('train/lddt_inter_ligand_ligand_diffusion', ..., logger=True)` but have no logger configured. You can enable one by doing `Trainer(logger=ALogger(...))`
+2026-12-15 18:36:35,935 - INFO - /opt/of3-venv/lib/python3.12/site-packages/pytorch_lightning/core/module.py:522: You called `self.log('train/lddt_inter_ligand_ligand_uha', ..., logger=True)` but have no logger configured. You can enable one by doing `Trainer(logger=ALogger(...))`
+2026-12-15 18:36:35,936 - INFO - /opt/of3-venv/lib/python3.12/site-packages/pytorch_lightning/core/module.py:522: You called `self.log('train/lddt_inter_ligand_ligand_uha_diffusion', ..., logger=True)` but have no logger configured. You can enable one by doing `Trainer(logger=ALogger(...))`
+2026-12-15 18:36:35,938 - INFO - /opt/of3-venv/lib/python3.12/site-packages/pytorch_lightning/core/module.py:522: You called `self.log('train/lddt_inter_protein_dna', ..., logger=True)` but have no logger configured. You can enable one by doing `Trainer(logger=ALogger(...))`
+2026-12-15 18:36:35,939 - INFO - /opt/of3-venv/lib/python3.12/site-packages/pytorch_lightning/core/module.py:522: You called `self.log('train/lddt_inter_protein_dna_15', ..., logger=True)` but have no logger configured. You can enable one by doing `Trainer(logger=ALogger(...))`
+2026-12-15 18:36:35,941 - INFO - /opt/of3-venv/lib/python3.12/site-packages/pytorch_lightning/core/module.py:522: You called `self.log('train/lddt_inter_protein_ligand', ..., logger=True)` but have no logger configured. You can enable one by doing `Trainer(logger=ALogger(...))`
+2026-12-15 18:36:35,942 - INFO - /opt/of3-venv/lib/python3.12/site-packages/pytorch_lightning/core/module.py:522: You called `self.log('train/lddt_inter_protein_ligand_diffusion', ..., logger=True)` but have no logger configured. You can enable one by doing `Trainer(logger=ALogger(...))`
+2026-12-15 18:36:35,944 - INFO - /opt/of3-venv/lib/python3.12/site-packages/pytorch_lightning/core/module.py:522: You called `self.log('train/lddt_inter_protein_protein', ..., logger=True)` but have no logger configured. You can enable one by doing `Trainer(logger=ALogger(...))`
+2026-12-15 18:36:35,945 - INFO - /opt/of3-venv/lib/python3.12/site-packages/pytorch_lightning/core/module.py:522: You called `self.log('train/lddt_intra_dna', ..., logger=True)` but have no logger configured. You can enable one by doing `Trainer(logger=ALogger(...))`
+2026-12-15 18:36:35,947 - INFO - /opt/of3-venv/lib/python3.12/site-packages/pytorch_lightning/core/module.py:522: You called `self.log('train/lddt_intra_dna_15', ..., logger=True)` but have no logger configured. You can enable one by doing `Trainer(logger=ALogger(...))`
+2026-12-15 18:36:35,948 - INFO - /opt/of3-venv/lib/python3.12/site-packages/pytorch_lightning/core/module.py:522: You called `self.log('train/lddt_intra_ligand', ..., logger=True)` but have no logger configured. You can enable one by doing `Trainer(logger=ALogger(...))`
+2026-12-15 18:36:35,950 - INFO - /opt/of3-venv/lib/python3.12/site-packages/pytorch_lightning/core/module.py:522: You called `self.log('train/lddt_intra_ligand_diffusion', ..., logger=True)` but have no logger configured. You can enable one by doing `Trainer(logger=ALogger(...))`
+2026-12-15 18:36:35,951 - INFO - /opt/of3-venv/lib/python3.12/site-packages/pytorch_lightning/core/module.py:522: You called `self.log('train/lddt_intra_ligand_uha', ..., logger=True)` but have no logger configured. You can enable one by doing `Trainer(logger=ALogger(...))`
+2026-12-15 18:36:35,953 - INFO - /opt/of3-venv/lib/python3.12/site-packages/pytorch_lightning/core/module.py:522: You called `self.log('train/lddt_intra_ligand_uha_diffusion', ..., logger=True)` but have no logger configured. You can enable one by doing `Trainer(logger=ALogger(...))`
+2026-12-15 18:36:35,954 - INFO - /opt/of3-venv/lib/python3.12/site-packages/pytorch_lightning/core/module.py:522: You called `self.log('train/lddt_intra_protein', ..., logger=True)` but have no logger configured. You can enable one by doing `Trainer(logger=ALogger(...))`
+2026-12-15 18:36:35,972 - INFO - `Trainer.fit` stopped: `max_steps=15` reached.
+2026-12-15 18:36:46,083 - WARNING - validation metric not existing in site-2
+2026-12-15 18:36:47,755 - INFO - Aggregated 1/2 results
+2026-12-15 18:36:47,762 - INFO - Finished one task run for client: site-2 interval: 2 task_processed: True
+2026-12-15 18:36:53,614 - WARNING - validation metric not existing in site-1
+2026-12-15 18:36:55,237 - INFO - Aggregated 2/2 results
+2026-12-15 18:36:55,252 - INFO - Finished one task run for client: site-1 interval: 2 task_processed: True
+2026-12-15 18:36:55,804 - INFO - Start persist model on server.
+2026-12-15 18:36:57,378 - INFO - [site-1] MEM rd=3 pid=12305 smaps={'Rss': 18489.4765625, 'Pss': 17958.02734375, 'Anonymous': 17589.453125, 'Swap': 0.0} ch=(2,26.1MB) gc=(136, 0, 0) cuda=3720.5MB
+2026-12-15 18:37:08,655 - INFO - End persist model on server.
+2026-12-15 18:37:08,655 - INFO - 
+--------------------------------------------------------------------------------
+                                Round 3 started.                                
+--------------------------------------------------------------------------------
+
+2026-12-15 18:37:08,656 - INFO - Sampled clients: ['site-1', 'site-2']
+2026-12-15 18:37:08,657 - INFO - Sending task train to ['site-1', 'site-2']
+2026-12-15 18:37:10,751 - INFO - set transaction info: tx_id='T5289580d-f839-4207-af79-fab4baf1f933', ref_id=12c6bd98-0e4e-4591-b553-8bd68f43b18c self.num_receivers=1
+2026-12-15 18:37:10,792 - INFO - set transaction info: tx_id='T9193ce64-0ad6-4d9b-b774-4cdbfd3702a2', ref_id=6c798e97-8c00-490f-b155-5f009ed8846b self.num_receivers=1
+2026-12-15 18:37:10,837 - INFO - execute for task (train)
+2026-12-15 18:37:10,837 - INFO - sending TASK_READY for 'train' to trainer site-2.simulate_job.client_api_trainer_1
+2026-12-15 18:37:10,865 - INFO - execute for task (train)
+2026-12-15 18:37:10,866 - INFO - sending TASK_READY for 'train' to trainer site-1.simulate_job.client_api_trainer_1
+2026-12-15 18:37:24,995 - INFO - [site-2] MEM rd=3 pid=12303 smaps={'Rss': 20491.84375, 'Pss': 19856.908203125, 'Anonymous': 19616.2890625, 'Swap': 0.0} ch=(2,26.2MB) gc=(37, 0, 0) cuda=3720.5MB
+2026-12-15 18:37:25,863 - INFO - object has been downloaded to all 1 receivers - clear cache
+2026-12-15 18:37:26,026 - INFO - waiting for result from external trainer
+2026-12-15 18:37:26,905 - INFO - LOCAL_RANK: 0 - CUDA_VISIBLE_DEVICES: [0]
+2026-12-15 18:37:29,588 - INFO - /opt/of3-venv/lib/python3.12/site-packages/pytorch_lightning/utilities/_pytree.py:21: `isinstance(treespec, LeafSpec)` is deprecated, use `isinstance(treespec, TreeSpec) and treespec.is_leaf()` instead.
+2026-12-15 18:37:53,630 - INFO - object has been downloaded to all 1 receivers - clear cache
+2026-12-15 18:37:54,968 - INFO - waiting for result from external trainer
+2026-12-15 18:37:58,579 - INFO - LOCAL_RANK: 0 - CUDA_VISIBLE_DEVICES: [1]
+2026-12-15 18:38:02,470 - INFO - /opt/of3-venv/lib/python3.12/site-packages/pytorch_lightning/utilities/_pytree.py:21: `isinstance(treespec, LeafSpec)` is deprecated, use `isinstance(treespec, TreeSpec) and treespec.is_leaf()` instead.
+Traceback (most recent call last):
+  File "/home/user/bench/of3_prof/of3_bench_job_prof.py", line 53, in <module>
+    main()
+  File "/home/user/bench/of3_prof/of3_bench_job_prof.py", line 45, in main
+    recipe.execute(env=SimEnv(num_clients=2, num_threads=2, gpu_config=args.gpus or None, workspace_root=args.ws))
+  File "/opt/of3-venv/lib/python3.12/site-packages/nvflare/recipe/spec.py", line 727, in execute
+    return self.run(env, server_exec_params=server_exec_params, client_exec_params=client_exec_params)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/of3-venv/lib/python3.12/site-packages/nvflare/recipe/spec.py", line 690, in run
+    return _run_summary.run_recipe_job(self._job, env)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/of3-venv/lib/python3.12/site-packages/nvflare/recipe/_run_summary.py", line 40, in run_recipe_job
+    job_id = env.deploy(job)
+             ^^^^^^^^^^^^^^^
+  File "/opt/of3-venv/lib/python3.12/site-packages/nvflare/recipe/sim_env.py", line 175, in deploy
+    raise RuntimeError(
+RuntimeError: Simulation failed with return code 247. Logs are in per-site subdirectories under /home/user/bench/ws_A_prof/of3_A_prof, e.g. server/log.txt and server/error_log.txt
+
+============================= RUN SUMMARY ==============================
+
+  NVIDIA FLARE · of3_A_prof
+  Simulation · 2 clients
+
+  ✗ Failed                                                      2285.3s
+
+  Status    FINISHED:EXECUTION_EXCEPTION
+
+  Failure details
+  No job error details are available locally.
+  Check the job's server and client logs.
+  Results   /home/user/bench/ws_A_prof/of3_A_prof

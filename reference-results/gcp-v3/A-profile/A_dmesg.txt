@@ -1,0 +1,19 @@
+[Tue Dec 15 17:34:51 2026] systemd[1]: Started systemd-journald.service - Journal Service.
+[Tue Dec 15 17:34:51 2026] audit: type=1400 audit(1797356091.291:129): apparmor="STATUS" operation="profile_replace" info="same as current profile, skipping" profile="unconfined" name="rsyslogd" pid=4091 comm="apparmor_parser"
+[Tue Dec 15 17:34:53 2026] loop3: detected capacity change from 0 to 8
+[Tue Dec 15 17:34:53 2026] audit: type=1400 audit(1797356093.791:130): apparmor="STATUS" operation="profile_replace" info="same as current profile, skipping" profile="unconfined" name="/usr/lib/snapd/snap-confine" pid=4428 comm="apparmor_parser"
+[Tue Dec 15 17:46:28 2026] hrtimer: interrupt took 3866 ns
+[Tue Dec 15 18:39:27 2026] google_guest_ag invoked oom-killer: gfp_mask=0x140cca(GFP_HIGHUSER_MOVABLE|__GFP_COMP), order=0, oom_score_adj=-999
+[Tue Dec 15 18:39:27 2026] CPU: 22 UID: 0 PID: 4123 Comm: google_guest_ag Tainted: G           O        7.0.0-1021-gcp #23~24.04.1-Ubuntu PREEMPTLAZY 
+[Tue Dec 15 18:39:27 2026] Tainted: [O]=OOT_MODULE
+[Tue Dec 15 18:39:27 2026] Hardware name: Google Google Compute Engine/Google Compute Engine, BIOS Google 11/25/2026
+[Tue Dec 15 18:39:27 2026] Call Trace:
+[Tue Dec 15 18:39:27 2026]  <TASK>
+--
+[Tue Dec 15 18:39:27 2026] [  39091]  1004 39091  1383098   139377   138699      677         1  3452928        0             0 pt_data_worker
+[Tue Dec 15 18:39:27 2026] [  39092]  1004 39092  1383066   139333   138676      656         1  3444736        0             0 pt_data_worker
+[Tue Dec 15 18:39:27 2026] [  39189]  1004 39189   988825    62822    62209      613         0  2002944        0             0 python
+[Tue Dec 15 18:39:27 2026] [  39190]  1004 39190   988798    62781    62182      599         0  1998848        0             0 python
+[Tue Dec 15 18:39:27 2026] oom-kill:constraint=CONSTRAINT_NONE,nodemask=(null),cpuset=/,mems_allowed=0,global_oom,task_memcg=/user.slice/user-1004.slice/session-20.scope,task=python,pid=12146,uid=1004
+[Tue Dec 15 18:39:27 2026] Out of memory: Killed process 12146 (python) total-vm:54500752kB, anon-rss:36304324kB, file-rss:2908kB, shmem-rss:0kB, UID:1004 pgtables:76100kB oom_score_adj:0
+[Tue Dec 15 18:39:29 2026] oom_reaper: reaped process 12146 (python), now anon-rss:0kB, file-rss:0kB, shmem-rss:0kB

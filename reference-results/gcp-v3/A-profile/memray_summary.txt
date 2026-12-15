@@ -1,0 +1,58 @@
+Memray ERROR: Invalid record type
+
+⚠  No debug information was found for the Python interpreter  ⚠
+
+Without debug information reports showing native traces may not include file 
+names and line numbers. Please use an interpreter built with debug symbols for 
+best results. Check https://bloomberg.github.io/memray/native_mode.html for more
+information regarding how memray resolves symbols.
+
+⚠  This capture file is large and may take a long time to process  ⚠
+
+Next time, consider using the `--aggregate` option to `memray run` to reduce the
+size of the file.
+Check https://bloomberg.github.io/memray/run.html#aggregated-capture-files for 
+more information.
+
+
+┏━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━┳━━━━━━━━┳━━━━━━━┳━━━━━━━┳━━━━━━━┳━━━━━━━┓
+┃                                     ┃        ┃ Total ┃       ┃   Own ┃       ┃
+┃                                     ┃ <Total ┃ Memo… ┃   Own ┃ Memo… ┃ Allo… ┃
+┃ Location                            ┃ Memor… ┃     % ┃ Memo… ┃     % ┃ Count ┃
+┡━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━╇━━━━━━━━╇━━━━━━━╇━━━━━━━╇━━━━━━━╇━━━━━━━┩
+│ <unknown> at <unknown>              │ 36.41… │ 99.9… │ 29.6… │ 81.3… │ 8250… │
+│ PyObject_Vectorcall at <unknown>    │ 32.07… │ 88.0… │ 0.00… │ 0.00% │ 7727… │
+│ run_path at <frozen runpy>          │ 30.76… │ 84.4… │ 0.00… │ 0.00% │ 7639… │
+│ _run_tracker at                     │ 30.76… │ 84.4… │ 0.00… │ 0.00% │ 7639… │
+│ /opt/of3-venv/lib/python3.12/site-… │        │       │       │       │       │
+│ <module> at                         │ 30.76… │ 84.4… │ 0.00… │ 0.00% │ 7639… │
+│ custom/of3_bench_client_prof.py     │        │       │       │       │       │
+│ _run_code at <frozen runpy>         │ 30.76… │ 84.4… │ 0.00… │ 0.00% │ 7639… │
+│ _run_module_code at <frozen runpy>  │ 30.76… │ 84.4… │ 0.00… │ 0.00% │ 7639… │
+│ PyEval_EvalCode at <unknown>        │ 30.76… │ 84.4… │ 0.00… │ 0.00% │ 7639… │
+│ main at                             │ 30.44… │ 83.5… │ 0.00… │ 0.00% │ 4623… │
+│ custom/of3_bench_client_prof.py     │        │       │       │       │       │
+│ _run at                             │ 30.41… │ 83.4… │ 0.00… │ 0.00% │ 4267… │
+│ /opt/of3-venv/lib/python3.12/site-… │        │       │       │       │       │
+│ _fit_impl at                        │ 30.41… │ 83.4… │ 0.00… │ 0.00% │ 4267… │
+│ /opt/of3-venv/lib/python3.12/site-… │        │       │       │       │       │
+│ _call_and_handle_interrupt at       │ 30.41… │ 83.4… │ 0.00… │ 0.00% │ 4267… │
+│ /opt/of3-venv/lib/python3.12/site-… │        │       │       │       │       │
+│ fit at                              │ 30.41… │ 83.4… │ 0.00… │ 0.00% │ 4267… │
+│ /opt/of3-venv/lib/python3.12/site-… │        │       │       │       │       │
+│ _PyObject_MakeTpCall at <unknown>   │ 29.43… │ 80.7… │ 0.00… │ 0.00% │ 4815… │
+│ c10::cuda::CUDACachingAllocator::N… │ 22.66… │ 62.1… │ 0.00… │ 0.00% │ 68265 │
+│ long) at <unknown>                  │        │       │       │       │       │
+│ c10::cuda::CUDACachingAllocator::N… │ 22.66… │ 62.1… │ 0.00… │ 0.00% │ 68263 │
+│ signed char, unsigned long,         │        │       │       │       │       │
+│ CUstream_st*) at <unknown>          │        │       │       │       │       │
+│ c10::cuda::CUDACachingAllocator::N… │ 22.66… │ 62.1… │ 0.00… │ 0.00% │ 68196 │
+│ long, CUstream_st*) at <unknown>    │        │       │       │       │       │
+│ c10::cuda::CUDACachingAllocator::N… │ 22.65… │ 62.1… │ 0.00… │ 0.00% │ 24344 │
+│ namespace)::AllocParams&, bool,     │        │       │       │       │       │
+│ std::shared_ptr<c10::GatheredConte… │        │       │       │       │       │
+│ const&,                             │        │       │       │       │       │
+│ std::unique_lock<std::recursive_mu… │        │       │       │       │       │
+│ at <unknown>                        │        │       │       │       │       │
+│ cuMemAlloc_v2 at <unknown>          │ 22.65… │ 62.1… │ 0.00… │ 0.00% │ 22337 │
+└─────────────────────────────────────┴────────┴───────┴───────┴───────┴───────┘
