@@ -12,6 +12,8 @@ COST = {
     "B-w0": dict(mode="B", workers=0, desc="step mode, num_workers=0"),
     "A-w2": dict(mode="A", workers=2, desc="fit per round, num_workers=2"),
     "B-w2": dict(mode="B", workers=2, desc="step mode, num_workers=2"),
+    "A-w8": dict(mode="A", workers=8, desc="fit per round, num_workers=8"),
+    "B-w8": dict(mode="B", workers=8, desc="step mode, num_workers=8"),
 }
 QUALITY = {
     "A": dict(mode="A", shuffle=1, restore=1, data="", desc="fit per round, shuffle on"),

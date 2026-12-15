@@ -1,0 +1,23 @@
+[Tue Dec 15 07:06:49 2026] python invoked oom-killer: gfp_mask=0x140cca(GFP_HIGHUSER_MOVABLE|__GFP_COMP), order=0, oom_score_adj=0
+[Tue Dec 15 07:06:49 2026]  oom_kill_process+0xd7/0x250
+[Tue Dec 15 07:06:49 2026]  ? oom_evaluate_task+0x105/0x200
+[Tue Dec 15 07:06:49 2026]  __alloc_pages_may_oom+0x109/0x1d0
+[Tue Dec 15 07:06:49 2026] [  pid  ]   uid  tgid total_vm      rss rss_anon rss_file rss_shmem pgtables_bytes swapents oom_score_adj name
+[Tue Dec 15 07:06:49 2026] oom-kill:constraint=CONSTRAINT_NONE,nodemask=(null),cpuset=/,mems_allowed=0,global_oom,task_memcg=/user.slice/user-1004.slice/session-73.scope,task=python,pid=54788,uid=1004
+[Tue Dec 15 07:06:49 2026] Out of memory: Killed process 54788 (python) total-vm:55097468kB, anon-rss:37068732kB, file-rss:2932kB, shmem-rss:0kB, UID:1004 pgtables:77676kB oom_score_adj:0
+[Tue Dec 15 08:39:42 2026] python invoked oom-killer: gfp_mask=0x440dc0(GFP_KERNEL_ACCOUNT|__GFP_ZERO|__GFP_COMP), order=0, oom_score_adj=0
+[Tue Dec 15 08:39:42 2026]  oom_kill_process+0xd7/0x250
+[Tue Dec 15 08:39:42 2026]  ? oom_evaluate_task+0x105/0x200
+[Tue Dec 15 08:39:42 2026]  __alloc_pages_may_oom+0x109/0x1d0
+[Tue Dec 15 08:39:42 2026] [  pid  ]   uid  tgid total_vm      rss rss_anon rss_file rss_shmem pgtables_bytes swapents oom_score_adj name
+[Tue Dec 15 08:39:42 2026] oom-kill:constraint=CONSTRAINT_NONE,nodemask=(null),cpuset=/,mems_allowed=0,global_oom,task_memcg=/user.slice/user-1004.slice/session-133.scope,task=python,pid=83864,uid=1004
+[Tue Dec 15 08:39:42 2026] Out of memory: Killed process 83864 (python) total-vm:85697724kB, anon-rss:44632276kB, file-rss:3196kB, shmem-rss:0kB, UID:1004 pgtables:138412kB oom_score_adj:0
+[Tue Dec 15 08:39:45 2026] oom_reaper: reaped process 83864 (python), now anon-rss:0kB, file-rss:0kB, shmem-rss:0kB
+[Tue Dec 15 09:50:00 2026] pt_data_worker invoked oom-killer: gfp_mask=0x140cca(GFP_HIGHUSER_MOVABLE|__GFP_COMP), order=0, oom_score_adj=0
+[Tue Dec 15 09:50:00 2026]  oom_kill_process+0xd7/0x250
+[Tue Dec 15 09:50:00 2026]  ? oom_evaluate_task+0x105/0x200
+[Tue Dec 15 09:50:00 2026]  __alloc_pages_may_oom+0x109/0x1d0
+[Tue Dec 15 09:50:00 2026] [  pid  ]   uid  tgid total_vm      rss rss_anon rss_file rss_shmem pgtables_bytes swapents oom_score_adj name
+[Tue Dec 15 09:50:00 2026] oom-kill:constraint=CONSTRAINT_NONE,nodemask=(null),cpuset=/,mems_allowed=0,global_oom,task_memcg=/user.slice/user-1004.slice/session-149.scope,task=python,pid=142386,uid=1004
+[Tue Dec 15 09:50:00 2026] Out of memory: Killed process 142386 (python) total-vm:91199564kB, anon-rss:46024892kB, file-rss:2860kB, shmem-rss:0kB, UID:1004 pgtables:149732kB oom_score_adj:0
+[Tue Dec 15 09:50:04 2026] oom_reaper: reaped process 142386 (python), now anon-rss:0kB, file-rss:0kB, shmem-rss:0kB

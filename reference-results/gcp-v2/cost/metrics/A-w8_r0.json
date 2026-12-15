@@ -1,0 +1,39 @@
+{
+ "Job wall time (s)": 141.46,
+ "Per round per site (s)": [
+  5.294662910299985,
+  5.297463062799989
+ ],
+ "Inside training batches (s)": [
+  10.544757040003333,
+  10.531227114995545
+ ],
+ "Batches minus first-of-round (s)": [
+  9.36623931600343,
+  9.352963991995239
+ ],
+ "DataLoader startup / epoch (s, mean)": 0.43314261040002294,
+ "DataLoader startup total / site (s)": 8.662852208000459,
+ "First step, rounds 2+ (s, mean)": 0.037762030736841645,
+ "First step, rounds 2+ (s, sum per site)": 0.7174785839999913,
+ "Peak host RSS (GB)": [
+  3.2543258666992188,
+  3.418720245361328
+ ],
+ "Peak GPU alloc (MB)": [
+  461.9814453125,
+  457.9814453125
+ ],
+ "fit() calls": [
+  20,
+  20
+ ],
+ "Unique samples /4096": [
+  3273,
+  3273
+ ],
+ "Held-out acc": 1.0,
+ "Held-out loss": 0.00015177312889136374,
+ "Tracebacks in log": 0,
+ "Sites reached end /2": 2
+}
