@@ -1,0 +1,60 @@
+2026-12-15 12:19:15,399 - INFO -            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+2026-12-15 12:19:15,399 - INFO -   File "/opt/of3-venv/lib/python3.12/site-packages/openfold3/core/data/primitives/quality_control/logging_utils.py", line 309, in wrapper
+2026-12-15 12:19:15,399 - INFO -     result = func(*args, **kwargs)
+2026-12-15 12:19:15,400 - INFO -              ^^^^^^^^^^^^^^^^^^^^^
+2026-12-15 12:19:15,400 - INFO -   File "/opt/of3-venv/lib/python3.12/site-packages/openfold3/core/data/primitives/featurization/msa.py", line 264, in create_msa_feature_precursor_of3
+2026-12-15 12:19:15,400 - INFO -     map_msas_to_tokens(
+2026-12-15 12:19:15,400 - INFO -   File "/opt/of3-venv/lib/python3.12/site-packages/openfold3/core/data/primitives/quality_control/logging_utils.py", line 309, in wrapper
+2026-12-15 12:19:15,401 - INFO -     result = func(*args, **kwargs)
+2026-12-15 12:19:15,401 - INFO -              ^^^^^^^^^^^^^^^^^^^^^
+2026-12-15 12:19:15,401 - INFO -   File "/opt/of3-venv/lib/python3.12/site-packages/openfold3/core/data/primitives/featurization/msa.py", line 197, in map_msas_to_tokens
+2026-12-15 12:19:15,401 - INFO -     msa_array = msa_array_vstack.msa[:, msa_column_positions]
+2026-12-15 12:19:15,401 - INFO -                 ~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^
+2026-12-15 12:19:15,402 - INFO - IndexError: index 272 is out of bounds for axis 1 with size 272
+2026-12-15 12:19:15,402 - INFO - WARNING:nvflare.client.cell.api.CellClientAPI:shutting down CellClientAPI at exit while task 'train' has not been sent; join worker threads using flare before the main thread returns
+2026-12-15 12:19:15,431 - INFO - Finished one task run for client: site-1 interval: 2 task_processed: True
+2026-12-15 12:19:16,543 - INFO - End the Simulator run.
+2026-12-15 12:19:16,586 - INFO - Clean up ClientRunner for : site-2 
+2026-12-15 12:20:15,517 - WARNING - trainer SHUTDOWN was not acknowledged (rc=timeout)
+2026-12-15 12:20:15,530 - INFO - End the Simulator run.
+Traceback (most recent call last):
+  File "/opt/data/of3_ops/of3_bench_job.py", line 52, in <module>
+    main()
+  File "/opt/data/of3_ops/of3_bench_job.py", line 45, in main
+    recipe.execute(env=SimEnv(num_clients=2, num_threads=2, gpu_config=args.gpus or None, workspace_root=args.ws))
+  File "/opt/of3-venv/lib/python3.12/site-packages/nvflare/recipe/spec.py", line 727, in execute
+    return self.run(env, server_exec_params=server_exec_params, client_exec_params=client_exec_params)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/of3-venv/lib/python3.12/site-packages/nvflare/recipe/spec.py", line 690, in run
+    return _run_summary.run_recipe_job(self._job, env)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/of3-venv/lib/python3.12/site-packages/nvflare/recipe/_run_summary.py", line 40, in run_recipe_job
+    job_id = env.deploy(job)
+             ^^^^^^^^^^^^^^^
+  File "/opt/of3-venv/lib/python3.12/site-packages/nvflare/recipe/sim_env.py", line 175, in deploy
+    raise RuntimeError(
+RuntimeError: Simulation failed with return code 2. Logs are in per-site subdirectories under /home/ruda/results_v2/of3/ws_B/of3_B, e.g. server/log.txt and server/error_log.txt
+
+============================= RUN SUMMARY ==============================
+
+  NVIDIA FLARE · of3_B
+  Simulation · 2 clients
+
+  ✗ Failed                                                      1628.7s
+
+  Status    FINISHED:EXECUTION_EXCEPTION
+
+  Failure details
+
+  Error     shareable data is not a valid DXO. Received Exception: ValueError:
+    the shareable is not a valid DXO - expect content_type DXO but got None
+  Where     server / IntimeModelSelector
+  Logs      server/error_log.txt
+
+  Also reported  trainer process group exited (rc=1) before task 'train'
+    produced a result
+  Where     site-2 / ClientAPIExecutor
+  Logs      site-2/error_log.txt
+
+  Full tracebacks and additional messages are in the logs.
+  Results   /home/ruda/results_v2/of3/ws_B/of3_B

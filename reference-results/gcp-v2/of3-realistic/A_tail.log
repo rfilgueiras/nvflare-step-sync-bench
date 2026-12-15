@@ -1,0 +1,60 @@
+2026-12-15 09:47:49,390 - WARNING - validation metric not existing in site-1
+2026-12-15 09:47:51,449 - INFO - Aggregated 1/2 results
+2026-12-15 09:47:51,457 - INFO - Finished one task run for client: site-1 interval: 2 task_processed: True
+2026-12-15 09:47:51,489 - WARNING - validation metric not existing in site-2
+2026-12-15 09:47:53,496 - INFO - Aggregated 2/2 results
+2026-12-15 09:47:53,507 - INFO - Finished one task run for client: site-2 interval: 2 task_processed: True
+2026-12-15 09:48:00,142 - INFO - Start persist model on server.
+2026-12-15 09:48:13,506 - INFO - End persist model on server.
+2026-12-15 09:48:13,507 - INFO - 
+--------------------------------------------------------------------------------
+                                Round 7 started.                                
+--------------------------------------------------------------------------------
+
+2026-12-15 09:48:13,507 - INFO - Sampled clients: ['site-1', 'site-2']
+2026-12-15 09:48:13,508 - INFO - Sending task train to ['site-1', 'site-2']
+2026-12-15 09:48:15,130 - INFO - set transaction info: tx_id='Tcfb0c558-6ab3-4831-a8f1-ffcf3f4bdc76', ref_id=d042a157-11ef-4212-aee0-c1288093d9d4 self.num_receivers=1
+2026-12-15 09:48:15,191 - INFO - set transaction info: tx_id='Tcea21da8-42dd-48e4-8d0f-0f85c89bd4fb', ref_id=f3da1c6c-24d3-43cb-8a34-e414fc5ec150 self.num_receivers=1
+2026-12-15 09:48:15,238 - INFO - execute for task (train)
+2026-12-15 09:48:15,238 - INFO - sending TASK_READY for 'train' to trainer site-2.simulate_job.client_api_trainer_1
+2026-12-15 09:48:15,240 - INFO - execute for task (train)
+2026-12-15 09:48:15,241 - INFO - sending TASK_READY for 'train' to trainer site-1.simulate_job.client_api_trainer_1
+2026-12-15 09:48:30,382 - INFO - object has been downloaded to all 1 receivers - clear cache
+2026-12-15 09:48:30,447 - INFO - waiting for result from external trainer
+2026-12-15 09:48:30,900 - INFO - LOCAL_RANK: 0 - CUDA_VISIBLE_DEVICES: [1]
+2026-12-15 09:48:33,183 - INFO - /opt/of3-venv/lib/python3.12/site-packages/pytorch_lightning/utilities/_pytree.py:21: `isinstance(treespec, LeafSpec)` is deprecated, use `isinstance(treespec, TreeSpec) and treespec.is_leaf()` instead.
+2026-12-15 09:48:52,056 - INFO - object has been downloaded to all 1 receivers - clear cache
+2026-12-15 09:48:52,127 - INFO - waiting for result from external trainer
+2026-12-15 09:48:52,570 - INFO - LOCAL_RANK: 0 - CUDA_VISIBLE_DEVICES: [0]
+2026-12-15 09:48:54,860 - INFO - /opt/of3-venv/lib/python3.12/site-packages/pytorch_lightning/utilities/_pytree.py:21: `isinstance(treespec, LeafSpec)` is deprecated, use `isinstance(treespec, TreeSpec) and treespec.is_leaf()` instead.
+Traceback (most recent call last):
+  File "/opt/data/of3_ops/of3_bench_job.py", line 52, in <module>
+    main()
+  File "/opt/data/of3_ops/of3_bench_job.py", line 45, in main
+    recipe.execute(env=SimEnv(num_clients=2, num_threads=2, gpu_config=args.gpus or None, workspace_root=args.ws))
+  File "/opt/of3-venv/lib/python3.12/site-packages/nvflare/recipe/spec.py", line 727, in execute
+    return self.run(env, server_exec_params=server_exec_params, client_exec_params=client_exec_params)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/of3-venv/lib/python3.12/site-packages/nvflare/recipe/spec.py", line 690, in run
+    return _run_summary.run_recipe_job(self._job, env)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/of3-venv/lib/python3.12/site-packages/nvflare/recipe/_run_summary.py", line 40, in run_recipe_job
+    job_id = env.deploy(job)
+             ^^^^^^^^^^^^^^^
+  File "/opt/of3-venv/lib/python3.12/site-packages/nvflare/recipe/sim_env.py", line 175, in deploy
+    raise RuntimeError(
+RuntimeError: Simulation failed with return code 247. Logs are in per-site subdirectories under /home/ruda/results_v2/of3/ws_A/of3_A, e.g. server/log.txt and server/error_log.txt
+
+============================= RUN SUMMARY ==============================
+
+  NVIDIA FLARE · of3_A
+  Simulation · 2 clients
+
+  ✗ Failed                                                      3094.7s
+
+  Status    FINISHED:EXECUTION_EXCEPTION
+
+  Failure details
+  No job error details are available locally.
+  Check the job's server and client logs.
+  Results   /home/ruda/results_v2/of3/ws_A/of3_A

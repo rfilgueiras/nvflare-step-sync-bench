@@ -1,0 +1,40 @@
+2026-12-15 12:19:03,923 - ExternalProcessBackend - INFO -                    ^^^^^^^^^^^^^^^^^^^^^^^^
+2026-12-15 12:19:03,924 - ExternalProcessBackend - INFO -   File "/opt/of3-venv/lib/python3.12/site-packages/openfold3/core/data/primitives/quality_control/logging_utils.py", line 309, in wrapper
+2026-12-15 12:19:03,924 - ExternalProcessBackend - INFO -     result = func(*args, **kwargs)
+2026-12-15 12:19:03,924 - ExternalProcessBackend - INFO -              ^^^^^^^^^^^^^^^^^^^^^
+2026-12-15 12:19:03,924 - ExternalProcessBackend - INFO -   File "/opt/of3-venv/lib/python3.12/site-packages/openfold3/core/data/pipelines/featurization/msa.py", line 147, in __call__
+2026-12-15 12:19:03,925 - ExternalProcessBackend - INFO -     msa_feature_precursor = self.create_feature_precursor(
+2026-12-15 12:19:03,925 - ExternalProcessBackend - INFO -                             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+2026-12-15 12:19:03,925 - ExternalProcessBackend - INFO -   File "/opt/of3-venv/lib/python3.12/site-packages/openfold3/core/data/pipelines/featurization/msa.py", line 74, in create_feature_precursor
+2026-12-15 12:19:03,926 - ExternalProcessBackend - INFO -     return create_msa_feature_precursor_of3(
+2026-12-15 12:19:03,926 - ExternalProcessBackend - INFO -            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+2026-12-15 12:19:03,926 - ExternalProcessBackend - INFO -   File "/opt/of3-venv/lib/python3.12/site-packages/openfold3/core/data/primitives/quality_control/logging_utils.py", line 309, in wrapper
+2026-12-15 12:19:03,926 - ExternalProcessBackend - INFO -     result = func(*args, **kwargs)
+2026-12-15 12:19:03,927 - ExternalProcessBackend - INFO -              ^^^^^^^^^^^^^^^^^^^^^
+2026-12-15 12:19:03,927 - ExternalProcessBackend - INFO -   File "/opt/of3-venv/lib/python3.12/site-packages/openfold3/core/data/primitives/featurization/msa.py", line 264, in create_msa_feature_precursor_of3
+2026-12-15 12:19:03,927 - ExternalProcessBackend - INFO -     map_msas_to_tokens(
+2026-12-15 12:19:03,927 - ExternalProcessBackend - INFO -   File "/opt/of3-venv/lib/python3.12/site-packages/openfold3/core/data/primitives/quality_control/logging_utils.py", line 309, in wrapper
+2026-12-15 12:19:03,928 - ExternalProcessBackend - INFO -     result = func(*args, **kwargs)
+2026-12-15 12:19:03,928 - ExternalProcessBackend - INFO -              ^^^^^^^^^^^^^^^^^^^^^
+2026-12-15 12:19:03,928 - ExternalProcessBackend - INFO -   File "/opt/of3-venv/lib/python3.12/site-packages/openfold3/core/data/primitives/featurization/msa.py", line 197, in map_msas_to_tokens
+2026-12-15 12:19:03,928 - ExternalProcessBackend - INFO -     msa_array = msa_array_vstack.msa[:, msa_column_positions]
+2026-12-15 12:19:03,928 - ExternalProcessBackend - INFO -                 ~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^
+2026-12-15 12:19:03,929 - ExternalProcessBackend - INFO - IndexError: index 272 is out of bounds for axis 1 with size 272
+2026-12-15 12:19:03,929 - ExternalProcessBackend - INFO - WARNING:nvflare.client.cell.api.CellClientAPI:shutting down CellClientAPI at exit while task 'train' has not been sent; join worker threads using flare before the main thread returns
+2026-12-15 12:19:04,142 - conn_manager - INFO - Connection [CN00003 Not Connected] is closed PID: 204914
+2026-12-15 12:19:14,230 - ClientAPIExecutor - ERROR - [identity=site-2, run=simulate_job, wf=controller, peer=simulator_server, peer_run=simulate_job, task_name=train, task_id=ec43add0-5819-49cd-b69e-6f9202cd0c1b] - trainer process group exited (rc=1) before task 'train' produced a result
+2026-12-15 12:19:14,257 - ClientRunner - INFO - [identity=site-2, run=simulate_job, wf=controller, peer=simulator_server, peer_run=simulate_job, task_name=train, task_id=ec43add0-5819-49cd-b69e-6f9202cd0c1b] - finished processing task
+2026-12-15 12:19:14,268 - ClientRunner - INFO - [identity=site-2, run=simulate_job, wf=controller, peer=simulator_server, peer_run=simulate_job, peer_rc=EXECUTION_EXCEPTION, task_name=train, task_id=ec43add0-5819-49cd-b69e-6f9202cd0c1b] - start to send task result to server
+2026-12-15 12:19:14,269 - FederatedClient - INFO - Starting to push execute result.
+2026-12-15 12:19:14,447 - Communicator - INFO - SubmitUpdate to: server. size: 973B (973 Bytes). time: 0.177933 seconds
+2026-12-15 12:19:14,447 - ClientRunner - INFO - [identity=site-2, run=simulate_job, wf=controller, peer=simulator_server, peer_run=simulate_job, peer_rc=EXECUTION_EXCEPTION, task_name=train, task_id=ec43add0-5819-49cd-b69e-6f9202cd0c1b] - task result sent to server
+2026-12-15 12:19:14,448 - ClientTaskWorker - INFO - Finished one task run for client: site-2 interval: 2 task_processed: True
+2026-12-15 12:19:15,092 - ClientRunner - INFO - [identity=site-2, run=simulate_job, peer=simulator_server, peer_run=simulate_job] - received request from Server to end current RUN
+2026-12-15 12:19:16,532 - FederatedClient - INFO - pull_task completed. Task name:__end_run__ Status:True 
+2026-12-15 12:19:16,533 - ClientRunner - INFO - [identity=site-2, run=simulate_job, peer=simulator_server, peer_run=simulate_job] - server asked to end the run
+2026-12-15 12:19:16,534 - ClientRunner - INFO - [identity=site-2, run=simulate_job] - started end-run events sequence
+2026-12-15 12:19:16,535 - ClientRunner - INFO - [identity=site-2, run=simulate_job] - ABOUT_TO_END_RUN fired
+2026-12-15 12:19:16,538 - ClientRunner - INFO - [identity=site-2, run=simulate_job] - Firing CHECK_END_RUN_READINESS ...
+2026-12-15 12:19:16,542 - ClientRunner - INFO - [identity=site-2, run=simulate_job] - END_RUN fired
+2026-12-15 12:19:16,543 - ClientTaskWorker - INFO - End the Simulator run.
+2026-12-15 12:19:16,586 - ClientTaskWorker - INFO - Clean up ClientRunner for : site-2 

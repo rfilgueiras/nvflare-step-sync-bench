@@ -15,11 +15,14 @@ def run(d, n, rounds):
     sites = [json.load(open(f"{d}/site-{i}.json")) for i in (1, 2)]
     ev = json.load(open(f"{d}/eval.json"))
     first2 = [bt for s in sites for k, bt in enumerate(s["batch_times"]) if k % n == 0 and k > 0]
+    loaders = [lt for s in sites for lt in s.get("loader_times", [])]
     return {
         "Job wall time (s)": float(open(f"{d}/job_wall_s").read()),
         "Per round per site (s)": [s["wall_s"] / rounds for s in sites],
         "Inside training batches (s)": [s["compute_s"] for s in sites],
         "Batches minus first-of-round (s)": [s["compute_s"] - sum(s["batch_times"][::n]) for s in sites],
+        "DataLoader startup / epoch (s, mean)": statistics.mean(loaders) if loaders else 0.0,
+        "DataLoader startup total / site (s)": sum(loaders) / 2,
         "First step, rounds 2+ (s, mean)": statistics.mean(first2) if first2 else 0.0,
         "First step, rounds 2+ (s, sum per site)": sum(first2) / 2,
         "Peak host RSS (GB)": [s["max_rss_mb"] / 1024 for s in sites],
