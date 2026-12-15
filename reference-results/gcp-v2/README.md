@@ -45,7 +45,7 @@ Two-site NVFlare simulation (`--gpus 0,1`, `N=5` steps/round, target 10 rounds, 
 | `fits` per site | 7 (1/round) | **1** (single `fit()`) | 7x fewer `fit()` calls |
 | Wall time / round (s) | 395.0 / 394.8 | **269.5 / 264.5** | **1.48x faster / round (-32%)** |
 | DataLoader startup `loader_times` (s) | `[1.45, 59.38, 58.72, 64.28, 81.81, 71.16, 91.10]` (site-1)<br>`[1.48, 59.51, 58.75, 63.12, 82.19, 67.46, 91.56]` (site-2) | `[4.63]` (site-1)<br>`[5.88]` (site-2) | **426.0 s -> 5.25 s** (-420.7 s/site over 7 vs 5 rds) |
-| DataLoader startup mean / epoch (s) | 60.85 (71.3 s/round for rounds 2-7) | **5.25** (one-time) | **11.6x lower** |
+| DataLoader startup mean / epoch (s) | 60.85 (70.8 s/round for rounds 2-7) | **5.25** (one-time) | **11.6x lower** |
 | Mean `train_step_s` (s) | 18.74 | 18.83 | ~parity |
 | Mean `val_s` / round (s) | 121.42 | 136.75 | ~comparable (5 val structures) |
 | Peak host RSS / site (GB) | 17.75 / 17.75 (host OOM at 44.6-46.0 GB `anon-rss`) | **11.27 / 11.19** | **-6.52 GB / site (-37%)** |

@@ -40,9 +40,11 @@ def plot_of3(arm_a_dir, arm_b_dir, out_dir):
 
     fig, axes = plt.subplots(1, 3, figsize=(13, 4))
 
-    # 1. Per-round time (normalized across completed rounds: A=7, B=5)
     ax = axes[0]
-    labels = ['Arm A\n(fit/round, 7 rds)', 'Arm B\n(step+#5813, 5 rds)']
+    labels = [
+        f"Arm A\n(fit/round, {a['rounds'][0]} rds)",
+        f"Arm B\n(step+#5813, {b['rounds'][0]} rds)",
+    ]
     per_rd = [statistics.mean(a['per_round_s']), statistics.mean(b['per_round_s'])]
     bars = ax.bar(labels, per_rd, color=['tab:red', 'tab:blue'])
     for bar, w in zip(bars, per_rd):
@@ -119,6 +121,8 @@ def main():
                 )
         plot_of3(f'{tmp}/A', f'{tmp}/B', args.out)
     else:
+        if not args.arm_a or not args.arm_b:
+            p.error('--arm-a and --arm-b are required unless --synthetic is set')
         plot_of3(args.arm_a, args.arm_b, args.out)
 
 

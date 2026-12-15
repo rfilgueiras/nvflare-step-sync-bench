@@ -143,6 +143,22 @@ Each FL job took about 13.5 min, the same for A and B.
 - The pretrained ESM2 does most of the work; a model trained from scratch or a harder task would likely show a
   bigger gap in the shuffled-once case.
 
+## OpenFold3 realistic benchmark (`of3/`)
+
+`of3/` reproduces the two-site OpenFold3 A-vs-B comparison on public RCSB PDB structures + OpenProteinSet MSAs
+(see [reference-results/gcp-v2/README.md](reference-results/gcp-v2/README.md)).
+
+1. Install `openfold3==0.5.0` alongside NVFlare `main` (`#5700` + `#5813`).
+2. Update the dataset/cache paths in `of3/runner.yml` (`train_cache.json`, `val_cache.json`, `preprocessed`,
+   `alignment_arrays`) to point to your local preprocessed PDB + MSA directory.
+3. Run Arm A (`--mode A`) and Arm B (`--mode B`) and plot with `of3/plot_v2.py`:
+
+```bash
+python of3/of3_bench_job.py --name of3_A --mode A --n 5 --rounds 10 --workers 8 --gpus 0,1 --out results/of3/A --ws results/of3/ws_A
+python of3/of3_bench_job.py --name of3_B --mode B --n 5 --rounds 10 --workers 8 --gpus 0,1 --out results/of3/B --ws results/of3/ws_B
+python of3/plot_v2.py --arm-a results/of3/A --arm-b results/of3/B --out results/of3
+```
+
 ## Licence
 
 Apache-2.0, see [LICENSE](LICENSE). Copyright 2026 Ruda Porto Filgueiras.

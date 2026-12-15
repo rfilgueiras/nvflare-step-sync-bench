@@ -13,7 +13,10 @@ def main():
     p.add_argument('--name', required=True)
     p.add_argument('--gpus', default='0,1')
     p.add_argument('--mode', choices=['A', 'B'], required=True)
-    p.add_argument('--runner-yaml', default='/opt/data/of3_ops/runner.yml')
+    p.add_argument(
+        '--runner-yaml',
+        default=os.path.join(os.path.dirname(os.path.abspath(__file__)), 'runner.yml'),
+    )
     p.add_argument('--n', type=int, default=5)
     p.add_argument('--rounds', type=int, default=10)
     p.add_argument('--workers', type=int, default=8)
