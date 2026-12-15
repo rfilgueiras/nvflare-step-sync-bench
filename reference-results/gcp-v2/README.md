@@ -38,7 +38,7 @@ With `num_workers=8`, `A-w8` is **1.26x slower** than `B-w8` (142 s vs 113 s) ev
 Two-site NVFlare simulation (`--gpus 0,1`, `N=5` steps/round, target 10 rounds, `bf16-mixed`, public RCSB PDB mmCIFs + `s3://openfold/pdb/` precomputed MSAs):
 
 - **Arm A (fit-per-round, `persistent_workers=False`, sequential validation):** Completed **7/10 rounds** (35 steps/site, 7 val rounds) twice and died both times at Round 7 from a reproducible **host RAM OOM-kill** (`sudo dmesg`: `pt_data_worker` triggered `oom-killer`, client `python` killed at **44.6–46.0 GB `anon-rss`**, exit code 247 = SIGKILL). Repeated `trainer.fit()` calls + 8-worker pool respawns accumulate host memory until exhausting the 96 GB host.
-- **Arm B (step mode `#5700` + validation overlap `#5813`, `persistent_workers=True`):** Completed **5/10 rounds** (25 steps/site, 5 val rounds) before `site-2` hit a dataset MSA alignment length mismatch in one sampled PDB structure (`openfold3/core/data/primitives/featurization/msa.py:197`, `IndexError: index 272 is out of bounds for axis 1 with size 272`).
+- **Arm B (step mode `#5700` + validation overlap `#5813`, `persistent_workers=False`):** Completed **5/10 rounds** (25 steps/site, 5 val rounds) before `site-2` hit a dataset MSA alignment length mismatch in one sampled PDB structure (`openfold3/core/data/primitives/featurization/msa.py:197`, `IndexError: index 272 is out of bounds for axis 1 with size 272`). Note: both Arm A and Arm B ran with `persistent_workers=False`, so 100% of the startup and memory improvement comes from step mode keeping a single `trainer.fit()` alive across rounds.
 
 | Metric | Arm A (7 rounds, before OOM-kill) | Arm B (5 rounds, before dataset MSA IndexError) | Delta |
 |---|---|---|---|
