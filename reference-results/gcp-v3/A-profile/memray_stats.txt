@@ -1,0 +1,61 @@
+Memray ERROR: Invalid record type
+
+📏 Total allocations:
+	222744018
+
+📦 Total memory allocated:
+	409.741GB
+
+📈 Peak memory usage:
+	36.440GB
+
+📊 Histogram of allocation size:
+	min: 1.000B
+	------------------------------------------------
+	< 9.000B   :  11543662 ▇▇▇
+	< 84.000B  :  98598817 ▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇
+	< 776.000B : 110542844 ▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇
+	< 7.132kB  :   1547207 ▇
+	< 65.551kB :    214046 ▇
+	< 602.425kB:    183226 ▇
+	< 5.536MB  :    108363 ▇
+	< 50.879MB :      5064 ▇
+	< 467.579MB:       768 ▇
+	<=4.297GB  :        21 ▇
+	------------------------------------------------
+	max: 4.297GB
+
+📂 Allocator type distribution:
+	 MALLOC: 219851157
+	 POSIX_MEMALIGN: 1588465
+	 REALLOC: 988075
+	 CALLOC: 289669
+	 MMAP: 26652
+
+🥇 Top 5 largest allocating locations (by size):
+	- packb:/opt/of3-venv/lib/python3.12/site-packages/msgpack/__init__.py:36 -> 29.751GB
+	- _process_value_according_to_param_policy:/opt/of3-venv/lib/python3.12/site-packages/torch/optim/optimizer.py:838 -> 15.523GB
+	- send_frame:/opt/of3-venv/lib/python3.12/site-packages/nvflare/fuel/f3/sfm/sfm_conn.py:194 -> 13.735GB
+	- <stack trace unavailable> -> 12.743GB
+	- <lambda>:/opt/of3-venv/lib/python3.12/site-packages/openfold3/core/utils/grad_manager.py:396 -> 11.889GB
+
+🥇 Top 5 largest allocating locations (by number of allocations):
+	- forward:/opt/of3-venv/lib/python3.12/site-packages/openfold3/core/model/primitives/linear.py:143 -> 37880731
+	- einsum:/opt/of3-venv/lib/python3.12/site-packages/torch/functional.py:372 -> 31994724
+	- <stack trace unavailable> -> 18409840
+	- layer_norm:/opt/of3-venv/lib/python3.12/site-packages/torch/nn/functional.py:2993 -> 18297340
+	- forward:/opt/of3-venv/lib/python3.12/site-packages/openfold3/core/model/primitives/linear.py:141 -> 5893017
+
+🥇 Top 5 allocating modules (by size):
+	- nvflare: 86.160GB total | 1113190 allocations
+	- scipy: 84.999GB total | 449997 allocations
+	- torch: 71.774GB total | 71080172 allocations
+	- numpy: 54.380GB total | 519525 allocations
+	- openfold3: 53.744GB total | 127034025 allocations
+
+🥇 Top 5 allocating modules (by number of allocations):
+	- openfold3: 53.744GB total | 127034025 allocations
+	- torch: 71.774GB total | 71080172 allocations
+	- <root>: 12.746GB total | 18410889 allocations
+	- triton: 1.379GB total | 2072666 allocations
+	- nvflare: 86.160GB total | 1113190 allocations

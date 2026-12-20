@@ -1,0 +1,32 @@
+Total py-spy samples: 8124
+Top 30 frames by inclusive samples:
+    879 ( 10.8%) | DiffusionTransformerBlock.forward (openfold3/core/model/layers/diffusion_transformer.py:154)
+    874 ( 10.8%) | Module._wrapped_call_impl (torch/nn/modules/module.py:1787)
+    872 ( 10.7%) | Module._call_impl (torch/nn/modules/module.py:1798)
+    802 (  9.9%) | _disable_dynamo.&lt;locals&gt;.inner (torch/_compile.py:54)
+    802 (  9.9%) | DisableContext.__call__.&lt;locals&gt;._fn (torch/_dynamo/eval_frame.py:1552)
+    802 (  9.9%) | checkpoint (torch/utils/checkpoint.py:606)
+    802 (  9.9%) | checkpoint_blocks (openfold3/core/utils/checkpointing.py:110)
+    786 (  9.7%) | _checkpoint_impl (torch/utils/checkpoint.py:678)
+    786 (  9.7%) | checkpoint_blocks.&lt;locals&gt;.chunker.&lt;locals&gt;.exec_sliced (openfold3/core/utils/checkpointing.py:90)
+    786 (  9.7%) | checkpoint_blocks.&lt;locals&gt;.exec (openfold3/core/utils/checkpointing.py:85)
+    783 (  9.6%) | checkpoint_blocks (openfold3/core/utils/checkpointing.py:98)
+    600 (  7.4%) | PairFormerBlock.forward (openfold3/core/model/latent/pairformer.py:179)
+    564 (  6.9%) | DiffusionAttentionPairBias.forward (openfold3/core/model/layers/attention_pair_bias.py:378)
+    515 (  6.3%) | DiffusionModule.forward (openfold3/core/model/structure/diffusion_module.py:207)
+    465 (  5.7%) | main(54, 55, [&apos;__main__&apos;], **{&apos;sys_path&apos;: [&apos;/home/user/bench/ws_A_prof/of3_A_prof/site-1/simulate_job/app_site-1/custom&apos;, &apos;/home/user/bench/ws_A_prof/of3_A_prof/server&apos;, &apos;/home/user&apos;, &apos;/usr/lib/python312.zip&apos;, &apos;/usr/lib/python3.12&apos;, &apos;/usr/lib/python3.12/lib-dynload&apos;, &apos;/opt/of3-venv/lib/python3.12/site-packages&apos;, &apos;/home/user/bench/ws_A_prof/of3_A_prof/site-1/simulate_job/app_site-2/custom&apos;, &apos;/home/user/bench/ws_A_prof/of3_A_prof/site-1/simulate_job/app_site-1/custom&apos;]})&quot;
+    465 (  5.7%) | process 20144:&quot;/opt/of3-venv/bin/python -c from multiprocessing.forkserver import main
+    446 (  5.5%) | _checkpoint_hook.__init__.&lt;locals&gt;.unpack_hook (torch/utils/checkpoint.py:1369)
+    446 (  5.5%) | _run_fn_with_dynamo_disabled (torch/utils/checkpoint.py:1336)
+    432 (  5.3%) | _checkpoint_without_reentrant_generator_impl.&lt;locals&gt;.recompute_fn (torch/utils/checkpoint.py:2020)
+    374 (  4.6%) | DiffusionTransformerBlock.forward (openfold3/core/model/layers/diffusion_transformer.py:178)
+    371 (  4.6%) | &lt;module&gt; (&lt;string&gt;:1)
+    371 (  4.6%) | main (multiprocessing/forkserver.py:274)
+    371 (  4.6%) | _serve_one (multiprocessing/forkserver.py:313)
+    368 (  4.5%) | DiffusionModule.forward (openfold3/core/model/structure/diffusion_module.py:232)
+    356 (  4.4%) | ConditionedTransitionBlock.forward (openfold3/core/model/layers/transition.py:385)
+    351 (  4.3%) | AtomAttentionDecoder.forward (openfold3/core/model/layers/sequence_local_atom_attention.py:678)
+    347 (  4.3%) | DiffusionTransformer.forward (openfold3/core/model/layers/diffusion_transformer.py:325)
+    346 (  4.3%) | AtomAttentionEncoder.forward (openfold3/core/model/layers/sequence_local_atom_attention.py:531)
+    329 (  4.0%) | PairBlock.forward (openfold3/core/model/latent/base_blocks.py:467)
+    315 (  3.9%) | process 22004:&quot;/opt/of3-venv/bin/python -c from multiprocessing.forkserver import main
