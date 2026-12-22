@@ -1,0 +1,15 @@
+[Wed Dec 16 00:18:37 2026] cuda-EvtHandlr invoked oom-killer: gfp_mask=0xcc0(GFP_KERNEL), order=0, oom_score_adj=0
+[Wed Dec 16 00:18:37 2026]  oom_kill_process+0xd7/0x250
+[Wed Dec 16 00:18:37 2026]  ? oom_evaluate_task+0x105/0x200
+[Wed Dec 16 00:18:37 2026]  __alloc_pages_may_oom+0x109/0x1d0
+[Wed Dec 16 00:18:37 2026] [  pid  ]   uid  tgid total_vm      rss rss_anon rss_file rss_shmem pgtables_bytes swapents oom_score_adj name
+[Wed Dec 16 00:18:37 2026] oom-kill:constraint=CONSTRAINT_NONE,nodemask=(null),cpuset=/,mems_allowed=0,global_oom,task_memcg=/user.slice/user-1003.slice/session-82.scope,task=python,pid=17491,uid=1003
+[Wed Dec 16 00:18:37 2026] Out of memory: Killed process 17491 (python) total-vm:58236208kB, anon-rss:40526044kB, file-rss:2984kB, shmem-rss:0kB, UID:1003 pgtables:84356kB oom_score_adj:0
+[Wed Dec 16 00:18:37 2026] cuda-EvtHandlr invoked oom-killer: gfp_mask=0xcc0(GFP_KERNEL), order=0, oom_score_adj=0
+[Wed Dec 16 00:18:37 2026]  oom_kill_process+0xd7/0x250
+[Wed Dec 16 00:18:37 2026]  ? oom_evaluate_task+0x105/0x200
+[Wed Dec 16 00:18:37 2026]  __alloc_pages_may_oom+0x109/0x1d0
+[Wed Dec 16 00:18:37 2026] [  pid  ]   uid  tgid total_vm      rss rss_anon rss_file rss_shmem pgtables_bytes swapents oom_score_adj name
+[Wed Dec 16 00:18:37 2026] oom-kill:constraint=CONSTRAINT_NONE,nodemask=(null),cpuset=/,mems_allowed=0,global_oom,task_memcg=/user.slice/user-1003.slice/session-82.scope,task=python,pid=17712,uid=1003
+[Wed Dec 16 00:18:37 2026] Out of memory: Killed process 17712 (python) total-vm:50467700kB, anon-rss:19167468kB, file-rss:67056kB, shmem-rss:96268kB, UID:1003 pgtables:42560kB oom_score_adj:0
+[Wed Dec 16 00:18:39 2026] oom_reaper: reaped process 17491 (python), now anon-rss:0kB, file-rss:0kB, shmem-rss:0kB
